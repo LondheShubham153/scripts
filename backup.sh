@@ -1,8 +1,9 @@
 #!/bin/bash
-<< help
-This is a shell script to take backups 
-can also be used with cron
-help
+<< help1
+This is a shell script to take backups of misc data from server. 
+can also be used with cron.
+Make sure to test it first in test environment before using it on production.
+help1
 
 source_dir="/home/ubuntu/devops-zero-to-hero/scripts"
 destination_dir="/home/ubuntu/devops-zero-to-hero/backups"
